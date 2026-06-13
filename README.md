@@ -1,1 +1,1 @@
-# Assisgnment-2
+https://resarchitecture.lovable.app
